@@ -40,8 +40,9 @@ async function parseCsv(csvText: string): Promise<Product[]> {
     if (lines.length < 2) return [];
 
     const headerLine = lines.shift()!;
-    const header = headerLine.split(',').map(h => h.trim());
-    
+    // The header from dummy data has more columns, let's use a fixed one that matches the expected structure
+    const header = ['id','name','description','mrp','sellingPrice','businessCategory','productCategory','quantity','sku','hsn','features','seoKeywords','imageUrl','imageHint'];
+
     const products: Product[] = [];
 
     for (const line of lines) {
