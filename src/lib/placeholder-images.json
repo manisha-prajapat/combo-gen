@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "keyboard",
+      "description": "A modern mechanical keyboard",
+      "imageUrl": "https://images.unsplash.com/photo-1595225386386-79c3543adbd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWNoYW5pY2FsJTIwa2V5Ym9hcmR8ZW58MHx8fHwxNzY1OTUwOTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanical keyboard"
+    },
+    {
+      "id": "mouse",
+      "description": "An ergonomic wireless mouse",
+      "imageUrl": "https://images.unsplash.com/photo-1629121291243-7b5e885cce9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb21wdXRlciUyMG1vdXNlfGVufDB8fHx8MTc2NTk2OTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer mouse"
+    },
+    {
+      "id": "headset",
+      "description": "A gaming headset with a microphone",
+      "imageUrl": "https://images.unsplash.com/photo-1710265029735-434f63c672c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnYW1pbmclMjBoZWFkc2V0fGVufDB8fHx8MTc2NjA0MDA1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming headset"
+    },
+    {
+      "id": "webcam",
+      "description": "A 1080p webcam for video conferencing",
+      "imageUrl": "https://images.unsplash.com/photo-1726127461372-547b9ffa4236?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWJjYW18ZW58MHx8fHwxNzY2MDEwMjc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "webcam"
+    },
+    {
+      "id": "monitor",
+      "description": "A 27-inch 4K computer monitor",
+      "imageUrl": "https://images.unsplash.com/photo-1426024120108-99cc76989c71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wdXRlciUyMG1vbml0b3J8ZW58MHx8fHwxNzY1OTUzMjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer monitor"
+    },
+    {
+      "id": "laptopstand",
+      "description": "An adjustable aluminum laptop stand",
+      "imageUrl": "https://images.unsplash.com/photo-1623251609314-97cc1f84e3ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYXB0b3AlMjBzdGFuZHxlbnwwfHx8fDE3NjYwNDAwNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop stand"
+    },
+    {
+      "id": "usbc_hub",
+      "description": "A USB-C hub with multiple ports",
+      "imageUrl": "https://images.unsplash.com/photo-1616578273577-5d54546f4dec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx1c2IlMjBodWJ8ZW58MHx8fHwxNzY1OTY3MTk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "usb hub"
+    },
+    {
+      "id": "deskmat",
+      "description": "A large leather desk mat",
+      "imageUrl": "https://images.unsplash.com/photo-1700451761309-656bd9439443?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZXNrJTIwbWF0fGVufDB8fHx8MTc2NjA0MDA1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk mat"
+    },
+    {
+      "id": "mic",
+      "description": "A studio quality USB microphone",
+      "imageUrl": "https://images.unsplash.com/photo-1619067321513-bb55a012e9b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaWNyb3Bob25lfGVufDB8fHx8MTc2NTk5OTUyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "microphone"
+    },
+    {
+      "id": "ringlight",
+      "description": "A selfie ring light with tripod stand",
+      "imageUrl": "https://images.unsplash.com/photo-1673196649671-eb09066ad6c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyaW5nJTIwbGlnaHR8ZW58MHx8fHwxNzY2MDQwMDU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ring light"
+    }
+  ]
 }
