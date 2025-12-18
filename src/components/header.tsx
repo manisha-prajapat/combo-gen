@@ -4,7 +4,7 @@ import { RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 interface HeaderProps {
-  onRefresh: () => void;
+  onRefresh?: () => void;
   isRefreshing: boolean;
 }
 
@@ -18,10 +18,10 @@ export function Header({ onRefresh, isRefreshing }: HeaderProps) {
         variant="outline"
         size="sm"
         onClick={onRefresh}
-        disabled={isRefreshing}
+        disabled={isRefreshing || !onRefresh}
         aria-label="Refresh product data"
       >
-        <RefreshCw className={isRefreshing ? "animate-spin" : ""} />
+        <RefreshCw className={isRefreshing ? "animate-spin mr-2" : "mr-2"} />
         <span className="hidden sm:inline-block">
           {isRefreshing ? "Refreshing..." : "Refresh CSV"}
         </span>

@@ -5,7 +5,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 export default function Loading() {
   return (
     <div className="flex flex-col min-h-screen bg-background">
-      <Header onRefresh={() => {}} isRefreshing />
+      <Header isRefreshing={true} />
       <div className="flex-1 grid grid-cols-1 lg:grid-cols-[1fr_384px] gap-6 p-4 sm:p-6">
         <main>
           <div className="flex items-center justify-between mb-6">
